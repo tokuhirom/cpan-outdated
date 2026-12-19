@@ -26,7 +26,9 @@ jobs:
         with:
           perl-version: ${{ matrix.perl }}
       - name: Install dependencies
-        run: cpanm -nq --installdeps --with-configure .
+        run: |
+          cpanm -nq Module::Build::Tiny
+          cpanm -nq --installdeps --with-configure .
       - name: Build
         run: |
           perl Build.PL
