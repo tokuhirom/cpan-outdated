@@ -1,4 +1,4 @@
-requires 'perl', '5.008001';
+requires 'perl', '5.024';
 
 requires 'CPAN::DistnameInfo', '0.1';
 requires 'ExtUtils::Installed';
@@ -13,3 +13,10 @@ requires 'URI';
 requires 'local::lib', '1.006008';
 requires 'version';
 
+on configure => sub {
+    requires 'Module::Build::Tiny', '0.035';
+};
+
+on develop => sub {
+    requires 'Test::Perl::Critic', '1.02';
+};
