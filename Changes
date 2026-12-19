@@ -1,4 +1,6 @@
 {{$NEXT}}
+    - Add --only option to check only the modules installed in the local::lib
+      directory given by -l or -L #40, #41 (trwyant)
 
 0.32 2017-03-22T09:42:04Z
     - Tests: add compatibility with dot-less-@INC perls (5.25.11+) #36, #37
