@@ -41,6 +41,7 @@ if ($help) {
     require Pod::Usage;
     Pod::Usage::pod2usage();
 }
+die "--only requires -l or -L\n" if $only && !defined $local_lib;
 
 $mirror =~ s:/$::;
 my $index_url = "${mirror}/modules/02packages.details.txt.gz";
@@ -219,9 +220,9 @@ sub make_inc {
             local::lib->install_base_perl_path($base),
             local::lib->install_base_arch_path($base),
         );
-	if ($only) {
-	    # Only the local::lib stuff
-	} elsif ($self_contained) {
+        if ($only) {
+            # Only the local::lib stuff
+        } elsif ($self_contained) {
             push @modified_inc, @Config{qw(privlibexp archlibexp)};
         } else {
             push @modified_inc, @INC;
