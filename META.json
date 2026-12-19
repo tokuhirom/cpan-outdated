@@ -36,6 +36,7 @@
             "Test::CPAN::Meta" : "0",
             "Test::MinimumVersion::Fast" : "0.04",
             "Test::PAUSE::Permissions" : "0.04",
+            "Test::Perl::Critic" : "1.02",
             "Test::Pod" : "1.41",
             "Test::Spellunker" : "v0.2.7"
          }
@@ -53,7 +54,7 @@
             "Pod::Usage" : "0",
             "URI" : "0",
             "local::lib" : "1.006008",
-            "perl" : "5.008001",
+            "perl" : "5.024",
             "version" : "0"
          }
       }
